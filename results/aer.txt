@@ -1,0 +1,23 @@
+
+============================================================
+RUNNING CUSTOM PARALLEL-PREFIX ALU TESTS
+============================================================
+[✓ PASS] ADD (11 + 7 + 1 = 19)
+[✓ PASS] ADD (28 + 4 = 32, overflow)
+[✓ PASS] SUB (22 - 6 = 16)
+[✓ PASS] AND (5 & 3 = 1)
+[✓ PASS] OR  (5 | 3 = 7)
+[✓ PASS] XOR (5 ^ 3 = 6)
+[✓ PASS] CMP (7 == 7, flag=1)
+[✓ PASS] CMP (7 != 3, flag=0)
+[✓ PASS] INC (15 + 1 = 16)
+[✓ PASS] INC (31 + 1 = 0, overflow)
+[✓ PASS] DEC (8 - 1 = 7)
+[✓ PASS] SHL (3 << 1 = 6)
+[✓ PASS] SHR (6 >> 1 = 3)
+[✓ PASS] PASSA (pass a=13)
+[✓ PASS] PASSB (pass b=9)
+
+============================================================
+Results: 15 passed, 0 failed out of 15 tests
+============================================================
